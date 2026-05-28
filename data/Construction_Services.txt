@@ -1,0 +1,12 @@
+Kitchen Remodel|Interior|8500.00|12500.00|Cabinets, counters, flooring, and finish updates
+Bathroom Remodel|Interior|5200.00|7800.00|Shower, vanity, tile, fixtures, and paint
+Room Addition|Interior|18000.00|27000.00|Framing, drywall, flooring, and finish work
+Drywall Repair|Interior|950.00|1600.00|Patch, texture, and finish damaged drywall
+Flooring Installation|Interior|2600.00|4100.00|New flooring installation for interior rooms
+Interior Painting|Interior|1800.00|2900.00|Interior wall and trim painting
+Roof Repair|Exterior|3200.00|5200.00|Repair damaged shingles, flashing, and roof sections
+Driveway Repair|Exterior|4200.00|6800.00|Repair cracked or damaged driveway surfaces
+Window Replacement|Exterior|3400.00|5400.00|Replace selected windows and seal exterior openings
+Fence Installation|Exterior|2800.00|4500.00|Install wood or vinyl fence sections
+Garage Build|Exterior|22000.00|34000.00|Build detached or attached garage structure
+Exterior Painting|Exterior|3600.00|5900.00|Exterior siding, trim, and finish painting
