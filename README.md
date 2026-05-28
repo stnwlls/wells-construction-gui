@@ -1,6 +1,6 @@
-# Wells Construction GUI
+# Python Construction GUI
 
-Wells Construction GUI is a Python desktop application for construction service browsing, client quote requests, and manager-side service and quote management.
+Python Construction GUI is a desktop application for construction service browsing, client quote requests, and manager-side service and quote management.
 
 ## Features
 
@@ -25,9 +25,9 @@ Wells Construction GUI is a Python desktop application for construction service 
 ## Run Locally
 
 ```bash
-python3 FinalProject_AUS2172957.py
+python3 construction_app.py
 ```
 
 ## Notes
 
-This was the final project for a Python programming course. It intentionally includes educational search and sort implementations to demonstrate core data-structure concepts.
+This project intentionally includes explicit search and sort implementations to demonstrate core data-structure concepts.
